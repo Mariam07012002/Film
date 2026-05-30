@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- css -->
+    <link rel="stylesheet" href="./style.css">
+    <!-- icon link -->
+    <link rel="shortcut icon" href="./img/logo.jpg" type="image/x-icon">
+    <!-- icons link -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" 
+    integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg==" 
+    crossorigin="anonymous" referrerpolicy="no-referrer"/>
+    <!-- google font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Bitcount+Grid+Double:
+    wght@100..900&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400;
+    1,500;1,600;1,700&family=Dancing+Script:wght@400..700&family=Manrope:wght@200..800&family=
+    Michroma&family=Monomakh&family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Playfair+Display:ital,wght@0,
+    400..900;1,400..900&family=Saira:ital,wght@0,100..900;1,100..900&family=Sigmar&display=swap" rel="stylesheet">
+    <title>FilmAura</title>
+    <!-- js link -->
+    <script type="module" src="./script.js" defer></script>
+</head>
+<body>
+  <!-- header and navigation -->
+   <header class="header continer">
+      <div class="logo">
+        <img src="./logo.jpg" alt="FilmAura logo">
+        <a href="#">FilmAura</a>
+      </div>
+      <nav class="nav">
+        <a href="#" class="nav_box">
+          <i class="fa-solid fa-house-chimney" style="color: #FFD43B;"></i>
+          Home
+        </a>
+        <a href="#films" class="nav_box">
+          <i class="fa-solid fa-film" style="color: #FFD43B;"></i>
+          Films
+        </a>
+        <a href="#tv_show" class="nav_box">
+          <i class="fa-solid fa-tv" style="color: #FFD43B;"></i>
+          TV Show
+        </a>
+      </nav>
+      <div class="button">
+        <div class="leng">
+          <i class="fa-solid fa-earth-americas" style="color: #FFD43B;"></i>
+            EN
+        </div>
+        <button class="sign_up">
+          <i class="fas fa-sign-in-alt"></i>
+          Log In
+        </button>
+        <button class="started">
+          <i class="fas fa-play"></i> 
+          Get Started
+        </button>
+      </div>
+  </header>
+  <main class="continer">
+    <h1 id="films">
+      Popular Films
+      <i class="fa-solid fa-film" style="color: #FFD43B;"></i>
+    </h1>
+    <div class="box_films"></div>
+    <h1 id="tv_show">
+      Popular TV Shows 
+      <i class="fa-solid fa-tv" style="color: #FFD43B;"></i>
+    </h1>
+    <div class="box_tv_shows"></div>
+  </main>
+  <!-- footer -->
+  <footer class="footer continer">
+    <div class="footer-content">
+      <p>&copy; 2025 FilmAura. All rights reserved.</p>
+      <div class="footer-links">
+        <a href="#">Privacy Policy</a>
+        <a href="#">Terms of Service</a>
+        <a href="#">Contact</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
